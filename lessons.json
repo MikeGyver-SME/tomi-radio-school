@@ -3,17 +3,17 @@
   "lessons": [
     {
       "date": "2026-12-03",
-      "id": "Practice: decibels",
+      "id": "G5B01",
       "title": "The Power of Three",
-      "question": "Approximately how many decibels represent a doubling of power?",
+      "question": "What dB change represents a factor of two increase or decrease in power?",
       "choices": [
-        "2 dB",
-        "3 dB",
-        "6 dB",
-        "9 dB"
+        "Approximately 9 dB",
+        "Approximately 6 dB",
+        "Approximately 3 dB",
+        "Approximately 2 dB"
       ],
-      "correct": 1,
-      "explanation": "Power ratios use 10 log₁₀(P₂/P₁). Doubling power gives +3.01 dB; halving gives −3.01 dB. This starter practice question is paraphrased, not an official exam item.",
+      "correct": 2,
+      "explanation": "Power ratios use 10 log₁₀(P₂/P₁). Doubling power gives +3.01 dB; halving gives −3.01 dB.",
       "tip": "Increasing transmitter power from 5 W to 10 W adds approximately 3 dB.",
       "memory": "Double the watts, add three dB.",
       "video": "tomi-daily-lesson-2026-12-03.mp4"
