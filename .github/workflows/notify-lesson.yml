@@ -13,4 +13,4 @@ jobs:
           DATE=$(python3 -c "import json; d=json.load(open('lessons.json')); print(d['lessons'][-1].get('date',''))")
           TITLE=$(python3 -c "import json; d=json.load(open('lessons.json')); print(d['lessons'][-1].get('title',''))")
           VIDEO=$(python3 -c "import json; d=json.load(open('lessons.json')); print(d['lessons'][-1].get('video') or 'not yet uploaded')")
-          curl -s -H "Title: Tomi's Radio School - $DATE lesson is live" -d "Tomi lesson for $DATE is in the repo: $TITLE. Video: $VIDEO." https://ntfy.sh/kj5ses-tomi-radio-school || echo "ntfy ping failed (best effort only)"
+          curl -s -H "Title: Tomi's Radio School - $DATE lesson is live" -H "Priority: 5" -d "Tomi lesson for $DATE is in the repo: $TITLE. Video: $VIDEO." https://ntfy.sh/kj5ses-tomi-radio-school || echo "ntfy ping failed (best effort only)"
