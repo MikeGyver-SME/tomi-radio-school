@@ -1,0 +1,16 @@
+name: Notify on lesson update
+on:
+  push:
+    paths:
+      - lessons.json
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send phone notification
+        run: |
+          DATE=$(python3 -c "import json; d=json.load(open('lessons.json')); print(d['lessons'][-1].get('date',''))")
+          TITLE=$(python3 -c "import json; d=json.load(open('lessons.json')); print(d['lessons'][-1].get('title',''))")
+          VIDEO=$(python3 -c "import json; d=json.load(open('lessons.json')); print(d['lessons'][-1].get('video') or 'not yet uploaded')")
+          curl -s -H "Title: Tomi's Radio School - $DATE lesson is live" -d "Tomi lesson for $DATE is in the repo: $TITLE. Video: $VIDEO." https://ntfy.sh/kj5ses-tomi-radio-school || echo "ntfy ping failed (best effort only)"
