@@ -17,6 +17,23 @@
       "tip": "Increasing transmitter power from 5 W to 10 W adds approximately 3 dB.",
       "memory": "Double the watts, add three dB.",
       "video": "tomi-daily-lesson-2026-12-03.mp4"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "G9D10",
+      "title": "Small Loop Nulls",
+      "question": "In which direction or directions does an electrically small loop (less than 1/10 wavelength in circumference) have nulls in its radiation pattern?",
+      "choices": [
+        "Broadside and in the plane of the loop",
+        "In the plane of the loop",
+        "Electrically small loops are omnidirectional",
+        "Broadside to the loop"
+      ],
+      "correct": 3,
+      "explanation": "An electrically small loop radiates strongest in the plane of the loop and has nulls broadside to it, perpendicular to the plane of the loop.",
+      "tip": "Turn the loop edge-on to the station to hear best; face-on is the null.",
+      "memory": "Small loop: nulls face you, signal edge-on.",
+      "video": "tomi-daily-lesson-2026-12-04.mp4"
     }
   ]
 }
