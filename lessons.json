@@ -13,7 +13,7 @@
         "Approximately 2 dB"
       ],
       "correct": 2,
-      "explanation": "Power ratios use 10 log₁₀(P₂/P₁). Doubling power gives +3.01 dB; halving gives −3.01 dB.",
+      "explanation": "Power ratios use 10 log\u2081\u2080(P\u2082/P\u2081). Doubling power gives +3.01 dB; halving gives \u22123.01 dB.",
       "tip": "Increasing transmitter power from 5 W to 10 W adds approximately 3 dB.",
       "memory": "Double the watts, add three dB.",
       "video": "tomi-daily-lesson-2026-12-03.mp4"
@@ -34,6 +34,23 @@
       "tip": "Turn the loop edge-on to the station to hear best; face-on is the null.",
       "memory": "Small loop: nulls face you, signal edge-on.",
       "video": "tomi-daily-lesson-2026-12-04.mp4"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "G4E10",
+      "title": "The Solar Panel Diode",
+      "question": "Why should a series diode be connected between a solar panel and a storage battery that is being charged by the panel?",
+      "choices": [
+        "To prevent damage to the battery due to excessive voltage at high illumination levels",
+        "To prevent discharge of the battery through the panel during times of low or no illumination",
+        "To limit the current flowing from the panel to a safe value",
+        "To prevent overload by regulating the charging voltage"
+      ],
+      "correct": 1,
+      "explanation": "A diode conducts in one direction only. In series with the panel it lets charging current flow into the battery by day and stops the battery from discharging back through the dark panel at night.",
+      "tip": "Think of the diode as a one-way valve for current: charge flows in, never back out.",
+      "memory": "Diode in series: charge in, never back out.",
+      "video": "tomi-daily-lesson-2026-12-05.mp4"
     }
   ]
 }
