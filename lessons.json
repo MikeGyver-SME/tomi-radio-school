@@ -13,7 +13,7 @@
         "Approximately 2 dB"
       ],
       "correct": 2,
-      "explanation": "Power ratios use 10 log\u2081\u2080(P\u2082/P\u2081). Doubling power gives +3.01 dB; halving gives \u22123.01 dB.",
+      "explanation": "Power ratios use 10 log₁₀(P₂/P₁). Doubling power gives +3.01 dB; halving gives −3.01 dB.",
       "tip": "Increasing transmitter power from 5 W to 10 W adds approximately 3 dB.",
       "memory": "Double the watts, add three dB.",
       "video": "tomi-daily-lesson-2026-12-03.mp4"
@@ -51,6 +51,23 @@
       "tip": "Think of the diode as a one-way valve for current: charge flows in, never back out.",
       "memory": "Diode in series: charge in, never back out.",
       "video": "tomi-daily-lesson-2026-12-05.mp4"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "G4E11",
+      "title": "The Charge Controller",
+      "question": "What precaution should be taken when connecting a solar panel to a lithium iron phosphate battery?",
+      "choices": [
+        "A series resistor must be in place",
+        "Ground the solar panel outer metal framework",
+        "The solar panel must have a charge controller",
+        "Ensure the battery is placed terminals-up"
+      ],
+      "correct": 2,
+      "explanation": "A lithium iron phosphate battery needs controlled charging voltage and current. A solar panel's raw output varies with sunlight and can overcharge the battery, so a charge controller sits between the panel and the battery to regulate the charge.",
+      "tip": "Panel, controller, battery — in that order.",
+      "memory": "Lithium battery plus solar panel means a charge controller in between.",
+      "video": "tomi-daily-lesson-2026-12-06.mp4"
     }
   ]
 }
