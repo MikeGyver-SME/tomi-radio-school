@@ -13,7 +13,7 @@
         "Approximately 2 dB"
       ],
       "correct": 2,
-      "explanation": "Power ratios use 10 log₁₀(P₂/P₁). Doubling power gives +3.01 dB; halving gives −3.01 dB.",
+      "explanation": "Power ratios use 10 log\u2081\u2080(P\u2082/P\u2081). Doubling power gives +3.01 dB; halving gives \u22123.01 dB.",
       "tip": "Increasing transmitter power from 5 W to 10 W adds approximately 3 dB.",
       "memory": "Double the watts, add three dB.",
       "video": "tomi-daily-lesson-2026-12-03.mp4"
@@ -65,9 +65,26 @@
       ],
       "correct": 2,
       "explanation": "A lithium iron phosphate battery needs controlled charging voltage and current. A solar panel's raw output varies with sunlight and can overcharge the battery, so a charge controller sits between the panel and the battery to regulate the charge.",
-      "tip": "Panel, controller, battery — in that order.",
+      "tip": "Panel, controller, battery \u2014 in that order.",
       "memory": "Lithium battery plus solar panel means a charge controller in between.",
       "video": "tomi-daily-lesson-2026-12-06.mp4"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "G9A09",
+      "title": "Standing Wave Ratio, Four to One",
+      "question": "What standing wave ratio results from connecting a 50-ohm feed line to a 200-ohm resistive load?",
+      "choices": [
+        "4:1",
+        "2:1",
+        "1:4",
+        "1:2"
+      ],
+      "correct": 0,
+      "explanation": "SWR is the ratio of the larger impedance to the smaller one. 200 ohms divided by 50 ohms is 4, so the SWR is 4:1.",
+      "tip": "Bigger over smaller: 200 / 50 = 4, so the SWR is 4 to 1.",
+      "memory": "Mismatch math: bigger divided by smaller is your SWR.",
+      "video": "tomi-daily-lesson-2026-12-07.mp4"
     }
   ]
 }
