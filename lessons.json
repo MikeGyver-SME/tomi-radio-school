@@ -13,7 +13,7 @@
         "Approximately 2 dB"
       ],
       "correct": 2,
-      "explanation": "Power ratios use 10 log\u2081\u2080(P\u2082/P\u2081). Doubling power gives +3.01 dB; halving gives \u22123.01 dB.",
+      "explanation": "Power ratios use 10 log₁₀(P₂/P₁). Doubling power gives +3.01 dB; halving gives −3.01 dB.",
       "tip": "Increasing transmitter power from 5 W to 10 W adds approximately 3 dB.",
       "memory": "Double the watts, add three dB.",
       "video": "tomi-daily-lesson-2026-12-03.mp4"
@@ -65,7 +65,7 @@
       ],
       "correct": 2,
       "explanation": "A lithium iron phosphate battery needs controlled charging voltage and current. A solar panel's raw output varies with sunlight and can overcharge the battery, so a charge controller sits between the panel and the battery to regulate the charge.",
-      "tip": "Panel, controller, battery \u2014 in that order.",
+      "tip": "Panel, controller, battery — in that order.",
       "memory": "Lithium battery plus solar panel means a charge controller in between.",
       "video": "tomi-daily-lesson-2026-12-06.mp4"
     },
@@ -85,6 +85,23 @@
       "tip": "Bigger over smaller: 200 / 50 = 4, so the SWR is 4 to 1.",
       "memory": "Mismatch math: bigger divided by smaller is your SWR.",
       "video": "tomi-daily-lesson-2026-12-07.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "G8B06",
+      "title": "Carson's Rule, Sixteen Kilohertz",
+      "question": "What is the total bandwidth of an FM phone transmission having 5 kHz deviation and 3 kHz modulating frequency?",
+      "choices": [
+        "8 kHz",
+        "5 kHz",
+        "3 kHz",
+        "16 kHz"
+      ],
+      "correct": 3,
+      "explanation": "Carson's rule: bandwidth is two times the deviation plus the modulating frequency. Two times (5 kHz + 3 kHz) is 16 kHz.",
+      "tip": "Add deviation and audio first, then double: 5 + 3 = 8, times 2 = 16 kHz.",
+      "memory": "FM bandwidth: add, then double — five plus three, times two, sixteen.",
+      "video": "tomi-daily-lesson-2026-12-08.mp4"
     }
   ]
 }
