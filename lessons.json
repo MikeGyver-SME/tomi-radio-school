@@ -102,6 +102,23 @@
       "tip": "Add deviation and audio first, then double: 5 + 3 = 8, times 2 = 16 kHz.",
       "memory": "FM bandwidth: add, then double — five plus three, times two, sixteen.",
       "video": "tomi-daily-lesson-2026-12-08.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "G5B14",
+      "title": "Peak Envelope Power, Six Twenty-Five",
+      "question": "What is the output PEP of 500 volts peak-to-peak across a 50-ohm load?",
+      "choices": [
+        "2500 watts",
+        "625 watts",
+        "5000 watts",
+        "8.75 watts"
+      ],
+      "correct": 1,
+      "explanation": "Peak envelope power is the RMS voltage squared divided by the load resistance. 500 volts peak-to-peak is about 176.8 volts RMS (500 divided by 2.828). 176.8 squared divided by 50 ohms is 625 watts.",
+      "tip": "Peak-to-peak is not RMS: divide the peak-to-peak voltage by 2.828 first, then square and divide by the load.",
+      "memory": "Five hundred peak to peak, fifty ohms, six twenty-five watts.",
+      "video": "tomi-daily-lesson-2026-12-09.mp4"
     }
   ]
 }
