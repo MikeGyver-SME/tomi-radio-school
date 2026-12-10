@@ -119,6 +119,23 @@
       "tip": "Peak-to-peak is not RMS: divide the peak-to-peak voltage by 2.828 first, then square and divide by the load.",
       "memory": "Five hundred peak to peak, fifty ohms, six twenty-five watts.",
       "video": "tomi-daily-lesson-2026-12-09.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "G5B06",
+      "title": "Peak Envelope Power, One Hundred Watts",
+      "question": "What is the PEP produced by 200 volts peak-to-peak across a 50-ohm dummy load?",
+      "choices": [
+        "1.4 watts",
+        "400 watts",
+        "100 watts",
+        "353.5 watts"
+      ],
+      "correct": 2,
+      "explanation": "Peak envelope power is the RMS voltage squared divided by the load resistance. 200 volts peak-to-peak is about 70.7 volts RMS (200 divided by 2.828). 70.7 squared divided by 50 ohms is 100 watts.",
+      "tip": "Peak-to-peak is not RMS: divide the peak-to-peak voltage by 2.828 first, then square and divide by the load.",
+      "memory": "Two hundred peak to peak, fifty ohms, one hundred watts.",
+      "video": "tomi-daily-lesson-2026-12-10.mp4"
     }
   ]
 }
