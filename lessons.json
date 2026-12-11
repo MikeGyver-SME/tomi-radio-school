@@ -136,6 +136,23 @@
       "tip": "Peak-to-peak is not RMS: divide the peak-to-peak voltage by 2.828 first, then square and divide by the load.",
       "memory": "Two hundred peak to peak, fifty ohms, one hundred watts.",
       "video": "tomi-daily-lesson-2026-12-10.mp4"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "G5A05",
+      "title": "Inductor Up, Capacitor Down",
+      "question": "How does an inductor react to AC?",
+      "choices": [
+        "As the frequency of the applied AC increases, the reactance decreases",
+        "As the amplitude of the applied AC increases, the reactance increases",
+        "As the amplitude of the applied AC increases, the reactance decreases",
+        "As the frequency of the applied AC increases, the reactance increases"
+      ],
+      "correct": 3,
+      "explanation": "Inductive reactance is X_L = 2πfL, so it rises in direct proportion to frequency. Double the frequency and the reactance doubles. A capacitor does the opposite: its reactance falls as frequency rises.",
+      "tip": "Frequency is the lever for an inductor, not amplitude: higher frequency, higher reactance.",
+      "memory": "Inductor up, capacitor down — as frequency climbs.",
+      "video": "tomi-daily-lesson-2026-12-11.mp4"
     }
   ]
 }
