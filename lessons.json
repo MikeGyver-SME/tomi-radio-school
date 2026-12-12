@@ -153,6 +153,23 @@
       "tip": "Frequency is the lever for an inductor, not amplitude: higher frequency, higher reactance.",
       "memory": "Inductor up, capacitor down — as frequency climbs.",
       "video": "tomi-daily-lesson-2026-12-11.mp4"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "G3B09",
+      "title": "One F2 Hop, Twenty-Five Hundred Miles",
+      "question": "What is the approximate maximum distance along the Earth’s surface normally covered in one hop using the F2 region?",
+      "choices": [
+        "12,000 miles",
+        "1,200 miles",
+        "2,500 miles",
+        "180 miles"
+      ],
+      "correct": 2,
+      "explanation": "The F2 region is the highest ionospheric layer, so a signal refracting off it travels the farthest before returning to Earth — about 2,500 miles in a single hop. The lower E region manages only about 1,200 miles per hop.",
+      "tip": "Higher layer, longer hop: F2 is highest, so its hop is the longest at 2,500 miles.",
+      "memory": "F2, twenty-five hundred — the highest layer makes the longest hop.",
+      "video": "tomi-daily-lesson-2026-12-12.mp4"
     }
   ]
 }
