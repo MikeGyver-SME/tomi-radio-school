@@ -170,6 +170,23 @@
       "tip": "Higher layer, longer hop: F2 is highest, so its hop is the longest at 2,500 miles.",
       "memory": "F2, twenty-five hundred — the highest layer makes the longest hop.",
       "video": "tomi-daily-lesson-2026-12-12.mp4"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "G4D05",
+      "title": "Twenty Over S9, One Hundred Times",
+      "question": "How does a signal that reads 20 dB over S9 compare to one that reads S9 on a receiver, assuming a properly calibrated S meter?",
+      "choices": [
+        "It is 100 times more powerful",
+        "It is 20 times less powerful",
+        "It is 10 times less powerful",
+        "It is 20 times more powerful"
+      ],
+      "correct": 0,
+      "explanation": "Every 10 dB multiplies power by ten. So 20 dB over S9 is ten times ten — 100 times the power of an S9 signal, not 20 times.",
+      "tip": "Split the decibels into tens: 20 dB is 10 dB plus 10 dB, so multiply by ten twice.",
+      "memory": "Twenty over, one hundred times.",
+      "video": "tomi-daily-lesson-2026-12-13.mp4"
     }
   ]
 }
