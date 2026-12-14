@@ -187,6 +187,23 @@
       "tip": "Split the decibels into tens: 20 dB is 10 dB plus 10 dB, so multiply by ten twice.",
       "memory": "Twenty over, one hundred times.",
       "video": "tomi-daily-lesson-2026-12-13.mp4"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "G4D07",
+      "title": "S Eight to S Nine, Four Times",
+      "question": "How much must the power output of a transmitter be raised to change the S meter reading on a distant receiver from S8 to S9?",
+      "choices": [
+        "Approximately 8 times",
+        "Approximately 2 times",
+        "Approximately 4 times",
+        "Approximately 1.5 times"
+      ],
+      "correct": 2,
+      "explanation": "One S unit is typically about 6 dB, and 6 dB is about four times the power. So moving a distant receiver from S8 to S9 takes roughly four times the transmitter power, not twice.",
+      "tip": "Remember the pair: 3 dB doubles power, 6 dB quadruples it — and one S unit is 6 dB.",
+      "memory": "One S unit, six decibels, four times the power.",
+      "video": "tomi-daily-lesson-2026-12-14.mp4"
     }
   ]
 }
