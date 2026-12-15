@@ -204,6 +204,23 @@
       "tip": "Remember the pair: 3 dB doubles power, 6 dB quadruples it — and one S unit is 6 dB.",
       "memory": "One S unit, six decibels, four times the power.",
       "video": "tomi-daily-lesson-2026-12-14.mp4"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "G4C08",
+      "title": "The Ferrite Choke",
+      "question": "Which of the following would reduce RF interference caused by common-mode current on an audio cable?",
+      "choices": [
+        "Add an additional insulating jacket to the cable",
+        "Place a ferrite choke on the cable",
+        "Ground the center conductor of the audio cable causing the interference",
+        "Connect the center conductor to the shield of all cables to short circuit the RFI signal"
+      ],
+      "correct": 1,
+      "explanation": "Common-mode RF current flows on the outside of an audio cable and can enter audio circuits, causing interference. A ferrite choke placed on the cable presents high impedance to that common-mode RF current while leaving the desired audio signal essentially unaffected.",
+      "tip": "Snap a ferrite choke around the audio cable to block common-mode RF current.",
+      "memory": "Ferrite on the cable: RF stopped, audio passes.",
+      "video": null
     }
   ]
 }
