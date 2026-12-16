@@ -221,6 +221,23 @@
       "tip": "Snap a ferrite choke around the audio cable to block common-mode RF current.",
       "memory": "Ferrite on the cable: RF stopped, audio passes.",
       "video": "tomi-daily-lesson-2026-12-15.mp4"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "G4D01",
+      "title": "Louder Without More Peak",
+      "question": "What is the purpose of a speech processor in a transceiver?",
+      "choices": [
+        "Prevent distortion of voice signals",
+        "Increase the apparent loudness of transmitted voice signals",
+        "Increase transmitter bass response for more natural-sounding SSB signals",
+        "Decrease high-frequency voice output to prevent out-of-band operation"
+      ],
+      "correct": 1,
+      "explanation": "A speech processor compresses the voice signal so its average power rises while peak power stays essentially the same. Higher average power makes the transmitted voice sound louder and easier to copy through noise \u2014 that is increased apparent loudness, not increased peak power.",
+      "tip": "Speech processor: apparent loudness and average power up, peak power unchanged.",
+      "memory": "Squeeze the quiet parts up \u2014 louder, same peak.",
+      "video": "tomi-daily-lesson-2026-12-16.mp4"
     }
   ]
 }
