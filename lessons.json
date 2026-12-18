@@ -13,7 +13,7 @@
         "Approximately 2 dB"
       ],
       "correct": 2,
-      "explanation": "Power ratios use 10 log₁₀(P₂/P₁). Doubling power gives +3.01 dB; halving gives −3.01 dB.",
+      "explanation": "Power ratios use 10 log\u2081\u2080(P\u2082/P\u2081). Doubling power gives +3.01 dB; halving gives \u22123.01 dB.",
       "tip": "Increasing transmitter power from 5 W to 10 W adds approximately 3 dB.",
       "memory": "Double the watts, add three dB.",
       "video": "tomi-daily-lesson-2026-12-03.mp4"
@@ -65,7 +65,7 @@
       ],
       "correct": 2,
       "explanation": "A lithium iron phosphate battery needs controlled charging voltage and current. A solar panel's raw output varies with sunlight and can overcharge the battery, so a charge controller sits between the panel and the battery to regulate the charge.",
-      "tip": "Panel, controller, battery — in that order.",
+      "tip": "Panel, controller, battery \u2014 in that order.",
       "memory": "Lithium battery plus solar panel means a charge controller in between.",
       "video": "tomi-daily-lesson-2026-12-06.mp4"
     },
@@ -100,7 +100,7 @@
       "correct": 3,
       "explanation": "Carson's rule: bandwidth is two times the deviation plus the modulating frequency. Two times (5 kHz + 3 kHz) is 16 kHz.",
       "tip": "Add deviation and audio first, then double: 5 + 3 = 8, times 2 = 16 kHz.",
-      "memory": "FM bandwidth: add, then double — five plus three, times two, sixteen.",
+      "memory": "FM bandwidth: add, then double \u2014 five plus three, times two, sixteen.",
       "video": "tomi-daily-lesson-2026-12-08.mp4"
     },
     {
@@ -149,16 +149,16 @@
         "As the frequency of the applied AC increases, the reactance increases"
       ],
       "correct": 3,
-      "explanation": "Inductive reactance is X_L = 2πfL, so it rises in direct proportion to frequency. Double the frequency and the reactance doubles. A capacitor does the opposite: its reactance falls as frequency rises.",
+      "explanation": "Inductive reactance is X_L = 2\u03c0fL, so it rises in direct proportion to frequency. Double the frequency and the reactance doubles. A capacitor does the opposite: its reactance falls as frequency rises.",
       "tip": "Frequency is the lever for an inductor, not amplitude: higher frequency, higher reactance.",
-      "memory": "Inductor up, capacitor down — as frequency climbs.",
+      "memory": "Inductor up, capacitor down \u2014 as frequency climbs.",
       "video": "tomi-daily-lesson-2026-12-11.mp4"
     },
     {
       "date": "2026-12-12",
       "id": "G3B09",
       "title": "One F2 Hop, Twenty-Five Hundred Miles",
-      "question": "What is the approximate maximum distance along the Earth’s surface normally covered in one hop using the F2 region?",
+      "question": "What is the approximate maximum distance along the Earth\u2019s surface normally covered in one hop using the F2 region?",
       "choices": [
         "12,000 miles",
         "1,200 miles",
@@ -166,9 +166,9 @@
         "180 miles"
       ],
       "correct": 2,
-      "explanation": "The F2 region is the highest ionospheric layer, so a signal refracting off it travels the farthest before returning to Earth — about 2,500 miles in a single hop. The lower E region manages only about 1,200 miles per hop.",
+      "explanation": "The F2 region is the highest ionospheric layer, so a signal refracting off it travels the farthest before returning to Earth \u2014 about 2,500 miles in a single hop. The lower E region manages only about 1,200 miles per hop.",
       "tip": "Higher layer, longer hop: F2 is highest, so its hop is the longest at 2,500 miles.",
-      "memory": "F2, twenty-five hundred — the highest layer makes the longest hop.",
+      "memory": "F2, twenty-five hundred \u2014 the highest layer makes the longest hop.",
       "video": "tomi-daily-lesson-2026-12-12.mp4"
     },
     {
@@ -183,7 +183,7 @@
         "It is 20 times more powerful"
       ],
       "correct": 0,
-      "explanation": "Every 10 dB multiplies power by ten. So 20 dB over S9 is ten times ten — 100 times the power of an S9 signal, not 20 times.",
+      "explanation": "Every 10 dB multiplies power by ten. So 20 dB over S9 is ten times ten \u2014 100 times the power of an S9 signal, not 20 times.",
       "tip": "Split the decibels into tens: 20 dB is 10 dB plus 10 dB, so multiply by ten twice.",
       "memory": "Twenty over, one hundred times.",
       "video": "tomi-daily-lesson-2026-12-13.mp4"
@@ -201,7 +201,7 @@
       ],
       "correct": 2,
       "explanation": "One S unit is typically about 6 dB, and 6 dB is about four times the power. So moving a distant receiver from S8 to S9 takes roughly four times the transmitter power, not twice.",
-      "tip": "Remember the pair: 3 dB doubles power, 6 dB quadruples it — and one S unit is 6 dB.",
+      "tip": "Remember the pair: 3 dB doubles power, 6 dB quadruples it \u2014 and one S unit is 6 dB.",
       "memory": "One S unit, six decibels, four times the power.",
       "video": "tomi-daily-lesson-2026-12-14.mp4"
     },
@@ -234,9 +234,9 @@
         "Decrease high-frequency voice output to prevent out-of-band operation"
       ],
       "correct": 1,
-      "explanation": "A speech processor compresses the voice signal so its average power rises while peak power stays essentially the same. Higher average power makes the transmitted voice sound louder and easier to copy through noise — that is increased apparent loudness, not increased peak power.",
+      "explanation": "A speech processor compresses the voice signal so its average power rises while peak power stays essentially the same. Higher average power makes the transmitted voice sound louder and easier to copy through noise \u2014 that is increased apparent loudness, not increased peak power.",
       "tip": "Speech processor: apparent loudness and average power up, peak power unchanged.",
-      "memory": "Squeeze the quiet parts up — louder, same peak.",
+      "memory": "Squeeze the quiet parts up \u2014 louder, same peak.",
       "video": "tomi-daily-lesson-2026-12-16.mp4"
     },
     {
@@ -255,6 +255,23 @@
       "tip": "Bond enclosures together; never connect ground conductors in series.",
       "memory": "Bond every box, and the hum has nowhere to flow.",
       "video": null
+    },
+    {
+      "date": "2026-12-18",
+      "id": "G9A08",
+      "title": "The Tuner Does Not Fix the Line",
+      "question": "If the SWR on an antenna feed line is 5:1, and a matching network at the transmitter end of the feed line is adjusted to present a 1:1 SWR to the transmitter, what is the resulting SWR on the feed line?",
+      "choices": [
+        "Between 1:1 and 5:1 depending on the reflected power at the transmitter",
+        "1:1",
+        "5:1",
+        "Between 1:1 and 5:1 depending on the characteristic impedance of the line"
+      ],
+      "correct": 2,
+      "explanation": "A matching network at the transmitter end only changes the impedance the transmitter sees. It does not change the mismatch at the antenna, so the SWR on the feed line itself stays 5:1, along with the extra loss that high SWR causes in a lossy line.",
+      "tip": "Tuner at the rig: transmitter sees 1:1, feed line still carries its own SWR.",
+      "memory": "Match at the antenna, or the line keeps its five to one.",
+      "video": "tomi-daily-lesson-2026-12-18.mp4"
     }
   ]
 }
