@@ -272,6 +272,23 @@
       "tip": "Tuner at the rig: transmitter sees 1:1, feed line still carries its own SWR.",
       "memory": "Match at the antenna, or the line keeps its five to one.",
       "video": "tomi-daily-lesson-2026-12-18.mp4"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "G9B02",
+      "title": "Droop the Radials, Raise the Ohms",
+      "question": "Which of the following is a common way to adjust the feed point impedance of an elevated quarter-wave ground-plane vertical antenna to be approximately 50 ohms?",
+      "choices": [
+        "Slope the radials downward",
+        "Slope the radials upward",
+        "Coil the radials",
+        "Lengthen the radials beyond one wavelength"
+      ],
+      "correct": 0,
+      "explanation": "An elevated quarter-wave ground-plane vertical with horizontal radials has a feed point impedance of roughly 36 ohms. Sloping the radials downward raises that impedance, and at about a 45-degree droop it reaches approximately 50 ohms, matching common coaxial feed line.",
+      "tip": "Flat radials sit near 36 ohms; slope them downward to reach about 50 ohms.",
+      "memory": "Droop the radials, raise the ohms.",
+      "video": "tomi-daily-lesson-2026-12-19.mp4"
     }
   ]
 }
