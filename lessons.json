@@ -289,6 +289,23 @@
       "tip": "Flat radials sit near 36 ohms; slope them downward to reach about 50 ohms.",
       "memory": "Droop the radials, raise the ohms.",
       "video": "tomi-daily-lesson-2026-12-19.mp4"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "G9B10",
+      "title": "Four Sixty-Eight Over Frequency",
+      "question": "What is the approximate length for a 1/2 wave dipole antenna cut for 14.250 MHz?",
+      "choices": [
+        "8 feet",
+        "24 feet",
+        "33 feet",
+        "16 feet"
+      ],
+      "correct": 2,
+      "explanation": "A half-wave dipole in feet is approximately 468 divided by the frequency in megahertz. For 14.250 MHz, 468 / 14.250 is about 32.8 feet, so the approximate length is 33 feet. Start slightly long and trim both ends evenly for lowest SWR.",
+      "tip": "Dipole feet = 468 / MHz; 468 / 14.250 is about 33 feet.",
+      "memory": "Four sixty-eight over frequency gives the dipole in feet.",
+      "video": "tomi-daily-lesson-2026-12-20.mp4"
     }
   ]
 }
