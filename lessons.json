@@ -306,6 +306,23 @@
       "tip": "Dipole feet = 468 / MHz; 468 / 14.250 is about 33 feet.",
       "memory": "Four sixty-eight over frequency gives the dipole in feet.",
       "video": "tomi-daily-lesson-2026-12-20.mp4"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "G7B05",
+      "title": "Three Bits, Eight States",
+      "question": "How many states does a 3-bit binary counter have?",
+      "choices": [
+        "16",
+        "3",
+        "8",
+        "6"
+      ],
+      "correct": 2,
+      "explanation": "Each bit in a binary counter doubles the number of possible states. One bit has 2 states, two bits have 4, and three bits have 2 x 2 x 2 = 8 states, counting from 000 through 111 before repeating.",
+      "tip": "States = 2 to the power of the number of bits; 2^3 = 8.",
+      "memory": "Each bit doubles it: two, four, eight.",
+      "video": "tomi-daily-lesson-2026-12-21.mp4"
     }
   ]
 }
