@@ -374,6 +374,23 @@
       "tip": "Silicon diode: about 0.7 volts forward. Germanium diode: about 0.3 volts.",
       "memory": "Silicon seven, germanium three.",
       "video": "tomi-daily-lesson-2026-12-24.mp4"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "G0B02",
+      "title": "Twenty Amps Needs Number Twelve",
+      "question": "According to the National Electrical Code, what is the minimum wire size that may be used safely for wiring with a 20-ampere circuit breaker?",
+      "choices": [
+        "AWG number 8",
+        "AWG number 20",
+        "AWG number 12",
+        "AWG number 16"
+      ],
+      "correct": 2,
+      "explanation": "According to the National Electrical Code, wiring protected by a 20-ampere circuit breaker must be at least AWG number 12. Thinner AWG number 14 wire is the match for a 15-ampere breaker \u2014 the breaker exists to protect the wire from overheating.",
+      "tip": "20-ampere breaker: AWG number 12 minimum. AWG number 14 goes with 15 amperes.",
+      "memory": "Twenty amps needs number twelve; fourteen stays at fifteen.",
+      "video": "tomi-daily-lesson-2026-12-25.mp4"
     }
   ]
 }
