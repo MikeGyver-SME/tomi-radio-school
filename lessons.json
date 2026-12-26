@@ -391,6 +391,23 @@
       "tip": "20-ampere breaker: AWG number 12 minimum. AWG number 14 goes with 15 amperes.",
       "memory": "Twenty amps needs number twelve; fourteen stays at fifteen.",
       "video": "tomi-daily-lesson-2026-12-25.mp4"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "G3A03",
+      "title": "Flare Light, Eight Minutes",
+      "question": "Approximately how long does it take the increased ultraviolet and X-ray radiation from a solar flare to affect radio propagation on Earth?",
+      "choices": [
+        "20 to 40 hours",
+        "8 minutes",
+        "28 days",
+        "1 to 2 hours"
+      ],
+      "correct": 1,
+      "explanation": "The increased ultraviolet and X-ray radiation from a solar flare travels at the speed of light, so it reaches Earth and begins affecting radio propagation in about 8 minutes \u2014 roughly as soon as the flare is seen.",
+      "tip": "Flare radiation is light-speed: about 8 minutes from Sun to Earth. Charged particles from a coronal mass ejection are far slower, taking 15 hours to several days.",
+      "memory": "Flare light, eight minutes.",
+      "video": "tomi-daily-lesson-2026-12-26.mp4"
     }
   ]
 }
