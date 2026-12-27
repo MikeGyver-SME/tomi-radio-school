@@ -408,6 +408,23 @@
       "tip": "Flare radiation is light-speed: about 8 minutes from Sun to Earth. Charged particles from a coronal mass ejection are far slower, taking 15 hours to several days.",
       "memory": "Flare light, eight minutes.",
       "video": "tomi-daily-lesson-2026-12-26.mp4"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "G8C02",
+      "title": "WSPR, the Whisper Beacon",
+      "question": "Which digital mode is used as a low-power beacon for assessing HF propagation?",
+      "choices": [
+        "PSK31",
+        "SSB-SC",
+        "MFSK16",
+        "WSPR"
+      ],
+      "correct": 3,
+      "explanation": "WSPR (pronounced whisper) is the digital mode used as a low-power beacon for assessing HF propagation: stations transmit tiny signals and receiving stations report where they were heard, mapping which bands are open.",
+      "tip": "Think whisper: WSPR sends very low-power beacon signals, and the reports back show how far HF propagation is carrying.",
+      "memory": "WSPR whispers, propagation answers.",
+      "video": "tomi-daily-lesson-2026-12-27.mp4"
     }
   ]
 }
