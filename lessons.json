@@ -425,6 +425,23 @@
       "tip": "Think whisper: WSPR sends very low-power beacon signals, and the reports back show how far HF propagation is carrying.",
       "memory": "WSPR whispers, propagation answers.",
       "video": "tomi-daily-lesson-2026-12-27.mp4"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "G5C04",
+      "title": "More Paths, Less Resistance",
+      "question": "What is the approximate total resistance of a 100- and a 200-ohm resistor in parallel?",
+      "choices": [
+        "67 ohms",
+        "150 ohms",
+        "300 ohms",
+        "75 ohms"
+      ],
+      "correct": 0,
+      "explanation": "For two resistors in parallel, total resistance is the product divided by the sum: (100 x 200) / (100 + 200) = 20,000 / 300, about 67 ohms. A parallel combination is always less than the smallest resistor.",
+      "tip": "Sanity-check first: the answer must be under 100 ohms, which eliminates 150 and 300 before any math.",
+      "memory": "Parallel paths: multiply, divide by the sum, land below the smallest.",
+      "video": "tomi-daily-lesson-2026-12-28.mp4"
     }
   ]
 }
