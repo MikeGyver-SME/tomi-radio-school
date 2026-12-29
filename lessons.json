@@ -442,6 +442,23 @@
       "tip": "Sanity-check first: the answer must be under 100 ohms, which eliminates 150 and 300 before any math.",
       "memory": "Parallel paths: multiply, divide by the sum, land below the smallest.",
       "video": "tomi-daily-lesson-2026-12-28.mp4"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "G7A03",
+      "title": "Both Halves of the Cycle",
+      "question": "Which type of rectifier circuit uses two diodes and a center-tapped transformer?",
+      "choices": [
+        "Full-wave",
+        "Synchronous",
+        "Half-wave",
+        "Full-wave bridge"
+      ],
+      "correct": 0,
+      "explanation": "Two diodes with a center-tapped transformer form a full-wave rectifier: each diode handles one half of the AC cycle, so all 360 degrees are converted to DC pulses at twice the input frequency \u2014 60 Hz in gives 120 Hz pulses.",
+      "tip": "Count the diodes and look for the center tap: two diodes plus a center-tapped transformer is full-wave; four diodes is a bridge.",
+      "memory": "Two diodes take turns, both halves work, pulses double.",
+      "video": "tomi-daily-lesson-2026-12-29.mp4"
     }
   ]
 }
