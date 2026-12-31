@@ -476,6 +476,23 @@
       "tip": "Hear a steady whistle or carrier in the passband? Reach for the notch filter, not the noise blanker.",
       "memory": "Notch out the carrier.",
       "video": "tomi-daily-lesson-2026-12-30.mp4"
+    },
+    {
+      "date": "2026-12-31",
+      "id": "G3C10",
+      "title": "Up High, Down Close",
+      "question": "What is near vertical incidence skywave (NVIS) propagation?",
+      "choices": [
+        "Long path HF propagation at sunrise and sunset",
+        "Propagation near the MUF",
+        "Short distance MF or HF propagation at high elevation angles",
+        "Double hop propagation near the LUF"
+      ],
+      "correct": 2,
+      "explanation": "NVIS sends the signal at a high elevation angle, nearly straight up. The ionosphere returns it nearby, so it covers short distances that ordinary low-angle skywave would skip over.",
+      "tip": "If the answer mentions high elevation angles and short distance, that is NVIS \u2014 not long path and not the MUF or LUF.",
+      "memory": "Up high, down close.",
+      "video": "tomi-daily-lesson-2026-12-31.mp4"
     }
   ]
 }
