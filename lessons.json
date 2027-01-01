@@ -493,6 +493,23 @@
       "tip": "If the answer mentions high elevation angles and short distance, that is NVIS \u2014 not long path and not the MUF or LUF.",
       "memory": "Up high, down close.",
       "video": "tomi-daily-lesson-2026-12-31.mp4"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "G1B01",
+      "title": "Two Hundred Feet",
+      "question": "What is the maximum height above ground for an antenna structure not near a public use airport without requiring notification to the FAA and registration with the FCC?",
+      "choices": [
+        "50 feet",
+        "250 feet",
+        "200 feet",
+        "100 feet"
+      ],
+      "correct": 2,
+      "explanation": "Away from a public use airport, an antenna structure may reach 200 feet above ground before FAA notification and FCC registration are required.",
+      "tip": "The airport exception is the trap \u2014 near a public use airport, lower limits can apply.",
+      "memory": "Two hundred feet before you notify and register.",
+      "video": "tomi-daily-lesson-2027-01-01.mp4"
     }
   ]
 }
