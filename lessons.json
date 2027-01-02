@@ -510,6 +510,23 @@
       "tip": "The airport exception is the trap \u2014 near a public use airport, lower limits can apply.",
       "memory": "Two hundred feet before you notify and register.",
       "video": "tomi-daily-lesson-2027-01-01.mp4"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "G1C01",
+      "title": "Thirty Meters, Two Hundred Watts",
+      "question": "What is the maximum transmitter power an amateur station may use on 10.140 MHz?",
+      "choices": [
+        "1000 watts PEP output",
+        "200 watts PEP output",
+        "2000 watts PEP output",
+        "1500 watts PEP output"
+      ],
+      "correct": 1,
+      "explanation": "10.140 MHz is in the 30-meter band, where transmitter power is limited to 200 watts PEP output \u2014 far below the usual 1500-watt limit on most other HF bands.",
+      "tip": "30 meters is special: no phone, and power capped at 200 watts PEP output.",
+      "memory": "Two hundred on thirty.",
+      "video": "tomi-daily-lesson-2027-01-02.mp4"
     }
   ]
 }
